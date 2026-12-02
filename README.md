@@ -26,9 +26,3 @@ Through this case study, students will explore image classification, computer vi
 2. Review the Rubric to understand the assignment requirements and final deliverables.
 3. Access the image data and review the supplemental materials.
 4. Begin developing your own gesture recognition model and interactive game!
-
-## References and Resources
-
-- [HaGRID – Hand Gesture Recognition Image Dataset](https://github.com/hukenovs/hagrid)
-- [TensorFlow – Transfer Learning and Fine-Tuning](https://www.tensorflow.org/tutorials/images/transfer_learning)
-- [OpenCV Documentation](https://docs.opencv.org/)
